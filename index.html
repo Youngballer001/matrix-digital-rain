@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#020805">
+  <title>Matrix Digital Rain</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <canvas id="matrix"></canvas>
+  <main class="app">
+    <header><a class="brand" href="#"><span>M</span> DIGITAL RAIN</a><div class="status">● SYSTEM ONLINE</div></header>
+    <section class="hero">
+      <p class="eyebrow">WELCOME TO THE SIMULATION</p>
+      <h1>THE MATRIX<span>.</span></h1>
+      <p class="subtitle">Decode the digital world, one falling character at a time.</p>
+      <div class="buttons">
+        <button id="toggle">Ⅱ Pause rain</button>
+        <button id="restart" class="secondary">↻ Restart</button>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><p class="eyebrow">CONFIGURATION</p><h2>Simulation controls</h2></div><small>LIVE SETTINGS</small></div>
+      <div class="grid">
+        <label>Rain speed <output id="speed-out">5</output><input id="speed" type="range" min="1" max="10" value="5"><small>Slow · Fast</small></label>
+        <label>Character density <output id="density-out">5</output><input id="density" type="range" min="1" max="10" value="5"><small>Sparse · Dense</small></label>
+        <label>Glow intensity <output id="glow-out">6</output><input id="glow" type="range" min="0" max="10" value="6"><small>Off · Bright</small></label>
+        <label class="check">Show center text <input id="show-title" type="checkbox" checked><small>Toggle the main title</small></label>
+      </div>
+    </section>
+    <footer><span>BUILT WITH HTML, CSS & JAVASCRIPT</span><span id="resolution"></span></footer>
+  </main>
+</body>
+</html>
